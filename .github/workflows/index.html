@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3b1722">
+<title>Happy New Year 2027 — EMZLY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div><div class="ambient a1"></div><div class="ambient a2"></div>
+<div class="progress"><span id="progressFill"></span></div>
+<main class="app">
+  <header class="brand"><span class="brand-mark">E</span><span>EMZLY <i>✦</i></span></header>
+
+  <!-- SCREEN 1 -->
+  <section class="screen active" id="s1">
+    <div class="kicker">A MOMENT TO CELEBRATE</div>
+    <div class="hero-glasses" aria-label="Two champagne glasses clinking">
+      <div class="glow-orb"></div>
+      <div class="glass glass-left">
+        <svg viewBox="0 0 170 300" role="img" aria-hidden="true">
+          <defs><linearGradient id="glassA" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".12"/><stop offset=".25" stop-color="#fff" stop-opacity=".8"/><stop offset=".48" stop-color="#d6b67c" stop-opacity=".12"/><stop offset=".8" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient><linearGradient id="wineA" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f6dfa4"/><stop offset="1" stop-color="#b47a38"/></linearGradient></defs>
+          <path d="M35 20 Q85 8 135 20 L120 122 Q111 157 88 169 L88 256 L119 269 L119 278 L51 278 L51 269 L82 256 L82 169 Q59 157 50 122 Z" fill="url(#glassA)" stroke="#fff3d8" stroke-width="3"/>
+          <path d="M48 105 Q85 113 122 105 L119 122 Q111 157 88 169 L82 169 Q59 157 50 122Z" fill="url(#wineA)" opacity=".9"/>
+          <path d="M49 26 Q82 16 119 26" fill="none" stroke="#fff" stroke-width="3" opacity=".85"/>
+          <path d="M55 38 L66 115" stroke="#fff" stroke-width="4" opacity=".35" stroke-linecap="round"/>
+          <circle cx="96" cy="93" r="3" fill="#fff5ce" opacity=".8"/><circle cx="109" cy="75" r="2" fill="#fff5ce" opacity=".8"/>
+        </svg>
+      </div>
+      <div class="glass glass-right">
+        <svg viewBox="0 0 170 300" role="img" aria-hidden="true">
+          <defs><linearGradient id="glassB" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".12"/><stop offset=".25" stop-color="#fff" stop-opacity=".8"/><stop offset=".48" stop-color="#d6b67c" stop-opacity=".12"/><stop offset=".8" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient><linearGradient id="wineB" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f6dfa4"/><stop offset="1" stop-color="#b47a38"/></linearGradient></defs>
+          <path d="M35 20 Q85 8 135 20 L120 122 Q111 157 88 169 L88 256 L119 269 L119 278 L51 278 L51 269 L82 256 L82 169 Q59 157 50 122 Z" fill="url(#glassB)" stroke="#fff3d8" stroke-width="3"/>
+          <path d="M48 105 Q85 113 122 105 L119 122 Q111 157 88 169 L82 169 Q59 157 50 122Z" fill="url(#wineB)" opacity=".9"/>
+          <path d="M49 26 Q82 16 119 26" fill="none" stroke="#fff" stroke-width="3" opacity=".85"/>
+          <path d="M55 38 L66 115" stroke="#fff" stroke-width="4" opacity=".35" stroke-linecap="round"/>
+          <circle cx="96" cy="93" r="3" fill="#fff5ce" opacity=".8"/><circle cx="109" cy="75" r="2" fill="#fff5ce" opacity=".8"/>
+        </svg>
+      </div>
+      <div class="clink">✧</div><div class="bubble b1">✦</div><div class="bubble b2">✧</div><div class="bubble b3">·</div>
+    </div>
+    <p class="eyebrow">3… 2… 1… CHEERS!</p>
+    <h1>Let’s welcome<br><em>2027</em> together.</h1>
+    <p class="sub">A little sparkle, a little hope, and a whole lot of beautiful wishes — from me to you.</p>
+    <button class="btn" onclick="go(2)">RAISE A GLASS <span>↗</span></button>
+    <div class="tiny-note">A NEW YEAR SURPRISE BY EMZLY</div>
+  </section>
+
+  <!-- SCREEN 2 -->
+  <section class="screen" id="s2">
+    <div class="kicker">THE FINAL MOMENTS</div><h2>Ready?</h2>
+    <p class="sub">Let’s count down to a fresh beginning.</p>
+    <button class="count-ring" id="countButton" onclick="startCountdown()"><span id="countNum">5</span><small>TAP TO START</small></button>
+    <p class="micro" id="countHint">Make a wish before the new year begins.</p>
+  </section>
+
+  <!-- SCREEN 3 -->
+  <section class="screen" id="s3">
+    <div class="kicker">A BRAND NEW CHAPTER</div>
+    <div class="year-stage"><div class="year-halo"></div><div class="year-3d">2027</div><div class="burst burst1">✦</div><div class="burst burst2">✧</div><div class="burst burst3">✺</div></div>
+    <h1 class="script-title">Happy New Year!</h1>
+    <p class="sub">May this year be extraordinary, just as you are.</p>
+    <button class="btn" onclick="go(4)">OPEN YOUR WISH <span>♡</span></button>
+  </section>
+
+  <!-- SCREEN 4 -->
+  <section class="screen" id="s4">
+    <div class="kicker">A NOTE FROM MY HEART</div>
+    <div class="envelope" onclick="this.classList.toggle('opened')"><div class="envelope-flap"></div><div class="envelope-letter"><span>DEAR YOU,</span><p>You deserve a year full of beautiful surprises.</p><b>— EMZLY ♡</b></div><div class="envelope-front">A LITTLE LETTER FOR YOU <span>✦</span></div></div>
+    <h2>To everyone<br><em>reading this…</em></h2>
+    <p class="sub">This wish is for you. Tap the envelope, then continue.</p>
+    <button class="btn" onclick="go(5)">READ MY MESSAGE <span>→</span></button>
+  </section>
+
+  <!-- SCREEN 5 -->
+  <section class="screen" id="s5">
+    <div class="kicker">MY WISH FOR YOU</div><div class="wish-seal">♡</div>
+    <h2>May your days<br>be filled with <em>magic.</em></h2>
+    <div class="message-card">
+      <p>May 2027 bring you peaceful mornings, genuine smiles, good health, endless reasons to be grateful, and the courage to chase every dream close to your heart.</p>
+      <p>May your hard work bloom into success, your heart find comfort, and your life be surrounded by people who truly care.</p>
+      <div class="sign">With love, <strong>EMZLY</strong></div>
+    </div>
+    <button class="btn" onclick="go(6)">ONE MORE SURPRISE <span>✧</span></button>
+  </section>
+
+  <!-- SCREEN 6 -->
+  <section class="screen" id="s6">
+    <div class="kicker">PICK A LITTLE BLESSING</div><h2>What should 2027<br>bring you most?</h2>
+    <p class="sub">Choose one and reveal your special wish.</p>
+    <div class="blessings">
+      <button onclick="bless(0)"><span>♡</span> LOVE</button><button onclick="bless(1)"><span>✦</span> SUCCESS</button>
+      <button onclick="bless(2)"><span>☼</span> PEACE</button><button onclick="bless(3)"><span>❀</span> HAPPINESS</button>
+    </div>
+    <div class="blessing-detail" id="blessingDetail" aria-live="polite">
+      <div class="detail-card">
+        <div class="detail-spark">✦　✧　♡</div>
+        <div class="detail-label" id="detailLabel">A LITTLE BLESSING</div>
+        <h3 id="detailTitle">A wish for you</h3>
+        <p id="detailMessage"></p>
+        <div class="detail-sign">WITH LOVE · EMZLY</div>
+        <button class="back-btn" onclick="closeBlessing()">← BACK TO WISHES</button>
+      </div>
+    </div>
+    <button class="btn" onclick="go(7)">FINAL WISH <span>↗</span></button>
+  </section>
+
+  <!-- SCREEN 7 -->
+  <section class="screen" id="s7">
+    <div class="kicker">FROM ME, TO YOU</div><div class="final-stars">✦　✧　✦</div>
+    <div class="celebration-scene" aria-hidden="true" id="celebrationScene">
+      <span class="firework fw-one">✺</span><span class="firework fw-two">✷</span><span class="firework fw-three">✹</span>
+      <span class="falling-flower flower-one">✿</span><span class="falling-flower flower-two">❀</span>
+      <span class="falling-flower flower-three">✾</span><span class="falling-flower flower-four">✽</span>
+      <span class="falling-flower flower-five">✿</span><span class="falling-flower flower-six">❀</span>
+    </div>
+    <div class="final-year">2027</div>
+    <h1 class="final-greeting">Happy New<br><em>Year!</em></h1>
+    <p class="sub">May all the good things find their way to you. Keep shining, keep smiling, and never stop believing in beautiful beginnings.</p>
+    <div class="final-sign">With lots of love,<br><strong>EMZLY ♡</strong></div>
+    <button class="btn btn-light" onclick="replay()">REPLAY THE MAGIC <span>↻</span></button>
+    <div class="tiny-note">MADE WITH LOVE · EMZLY · 2027</div>
+  </section>
+  <footer><span>EMZLY ✦ 2027</span><span id="pageLabel">01 / 07</span></footer>
+</main>
+<div class="confetti-layer" id="confetti"></div>
+<script src="script.js"></script>
+</body></html>
